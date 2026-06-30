@@ -20,7 +20,7 @@ Ever wanted to create your own super-powered quiz? This app lets you pick a subj
 
 ## 🎮 How to Play
 
-1.  **Subject**: Type something like "Science" or "History".
+1.  **Subject**: Type something like "Science" or "Geography".
 2.  **Topic**: Type something specific like "Space" or "Dinosaurs".
 3.  **Count**: Pick how many questions you want.
 4.  **Click "Generate"** and watch the magic happen! ✨
@@ -29,4 +29,4 @@ Ever wanted to create your own super-powered quiz? This app lets you pick a subj
 - `main.py`: The "brain" of our app.
 - `static/index.html`: The "face" of our app that you see in the browser.
 
-Built with ❤️ by Startocode.
+Built with ❤️ by Ama Badu Afriyie.
