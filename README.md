@@ -27,6 +27,6 @@ Ever wanted to create your own super-powered quiz? This app lets you pick a subj
 
 ## 📂 What's inside?
 - `main.py`: The "brain" of our app.
-- `static/index.html`: The "face" of our app that you see in the browser.
+- `template/index.html`: The "face" of our app that you see in the browser.
 
 Built with ❤️ by Ama Badu Afriyie.
